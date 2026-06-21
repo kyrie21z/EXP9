@@ -1,0 +1,23 @@
+# Dataset and generated experiment assets
+train/
+test/
+models/
+outputs/
+
+# Extracted desktop application bundle
+squashfs-root/
+
+# Local/runtime noise
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*~
